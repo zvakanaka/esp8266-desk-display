@@ -1,14 +1,15 @@
-Probably need UART to use serial USB to communicate with computer (so build into firmware next time)
-May want to do LFS since uploading is easy, not a need though (unless for convenience OR if NodeMCU-Tool doesn't work)
-
+# ESP8266 Desk Display
 
 https://nodemcu.readthedocs.io/en/release/getting-started/#cloud-builder
 
 
-Install esptool.py
-https://nodemcu.readthedocs.io/en/release/getting-started/#esptoolpy
+Install [esptool.py](https://nodemcu.readthedocs.io/en/release/getting-started/#esptoolpy)
+
 
 Generate download link of bootloader (use floating point, one of the 2 download links).
+
+Build against the release branch and include the following modules: enduser_setup, file, gpio, http, i2c, mdns, mqtt, net, node, ow, tmr, u8g2, uart, wifi, tls:
+
 https://nodemcu.readthedocs.io/en/release/getting-started/#cloud-builder
 
 Install [NodeMCU-Tool](https://github.com/NodeMCU-Tool/NodeMCU-Tool)
@@ -24,6 +25,5 @@ nodemcu-tool run --port=/dev/ttyUSB0 helloworld.lua
 
 ## TODO
 
-- MQTT test
 - Dithering algo
 - Draw pixels from array/message
